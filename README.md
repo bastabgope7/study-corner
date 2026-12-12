@@ -4,7 +4,7 @@
 
 Study Corner is a free, responsive educational website for students in Classes 8–10. It offers clear lessons, step-by-step worked examples, interactive quizzes and a progress dashboard. The first course is **Mathematics: Linear Equations in One Variable** (3 lessons + an 8-question practice quiz).
 
-**Live site:** _add your GitHub Pages link here after deployment_
+**Live site:** https://bastabgope7.github.io/study-corner/
 
 ## Features
 
