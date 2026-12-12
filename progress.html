@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Progress — Study Corner</title>
+  <meta name="description" content="Track your completed lessons, quiz scores and what to learn next.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="progress.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="progress">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-header ink-surface">
+      <div class="container">
+        <h1 class="page-title">My Progress</h1>
+        <p class="page-subtitle">See your completed lessons, quiz scores and what to learn next.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <!-- The dashboard is built by js/progress.js from your saved progress -->
+      <div class="container" id="progress-root"></div>
+      <noscript><div class="container"><p>Please turn on JavaScript to see your progress.</p></div></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="course-data.js"></script>
+  <script src="main.js"></script>
+  <script src="storage.js"></script>
+  <script src="navigation.js"></script>
+  <script src="progress.js"></script>
+</body>
+</html>

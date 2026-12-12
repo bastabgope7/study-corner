@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Background shapes -->
+  <circle cx="270" cy="220" r="190" fill="#EFF6FF"/>
+  <circle cx="455" cy="78" r="34" fill="#DBEAFE"/>
+  <circle cx="62" cy="372" r="22" fill="#DCFCE7"/>
+  <text x="452" y="214" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700" fill="#93C5FD">+</text>
+  <text x="48" y="290" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#93C5FD">÷</text>
+
+  <!-- Notebook -->
+  <g filter="url(#soft-shadow)">
+    <rect x="120" y="66" width="290" height="300" rx="16" fill="#FFFFFF"/>
+  </g>
+  <path d="M136 66h258a16 16 0 0 1 16 16v30H120V82a16 16 0 0 1 16-16z" fill="#2563EB"/>
+  <text x="144" y="96" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Solve for x</text>
+  <circle cx="386" cy="89" r="5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="370" cy="89" r="5" fill="#FFFFFF" opacity="0.35"/>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="144" y="142" font-size="11" font-weight="600" fill="#64748B" letter-spacing="1">STEP 1</text>
+    <text x="144" y="168" font-size="22" font-weight="600" fill="#0F172A">x + 5 = 12</text>
+    <line x1="144" y1="186" x2="386" y2="186" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <text x="144" y="210" font-size="11" font-weight="600" fill="#64748B" letter-spacing="1">STEP 2</text>
+    <text x="144" y="236" font-size="19" fill="#475569">x + 5 − 5 = 12 − 5</text>
+    <line x1="144" y1="254" x2="386" y2="254" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <text x="144" y="278" font-size="11" font-weight="600" fill="#64748B" letter-spacing="1">ANSWER</text>
+    <text x="144" y="306" font-size="24" font-weight="700" fill="#2563EB">x = 7</text>
+    <circle cx="230" cy="298" r="13" fill="#16A34A"/>
+    <path d="M224 298l4.5 4.5 8-8.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="144" y="340" font-size="13" fill="#64748B">Check: 7 + 5 = 12</text>
+  </g>
+
+  <!-- Variable tag -->
+  <g filter="url(#soft-shadow)">
+    <rect x="6" y="128" width="124" height="58" rx="14" fill="#FFFFFF"/>
+  </g>
+  <circle cx="34" cy="157" r="16" fill="#EFF6FF"/>
+  <text x="28" y="163" font-family="Poppins, Arial, sans-serif" font-size="17" font-weight="700" fill="#2563EB" font-style="italic">x</text>
+  <text x="58" y="152" font-family="Inter, Arial, sans-serif" font-size="11" fill="#64748B">Variable</text>
+  <text x="58" y="170" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Unknown</text>
+
+  <!-- Quiz score card -->
+  <g filter="url(#soft-shadow)">
+    <rect x="334" y="292" width="166" height="96" rx="14" fill="#FFFFFF"/>
+  </g>
+  <text x="352" y="322" font-family="Inter, Arial, sans-serif" font-size="12" fill="#64748B">Quiz score</text>
+  <text x="352" y="351" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">4 / 5</text>
+  <text x="430" y="351" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#16A34A">80%</text>
+  <rect x="352" y="364" width="130" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="352" y="364" width="104" height="8" rx="4" fill="#16A34A"/>
+</svg>

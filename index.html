@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Corner — Understand. Practise. Improve.</title>
+  <meta name="description" content="Study Corner offers simple explanations, worked examples and interactive quizzes for students in Classes 8–10.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles: tokens/base → components → screen-size adjustments -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Filled in by js/navigation.js -->
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+
+    <!-- A. Hero: a worked solution writes itself out, step by step -->
+    <section class="hero ink-surface">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="eyebrow"><span class="eyebrow-dot"><i data-lucide="sparkles"></i></span> Free maths lessons for Classes 8–10</span>
+          <h1 class="hero-title">Understand every step, not just the answer.</h1>
+          <p class="hero-text">
+            Clear lessons, fully worked examples and practice quizzes that explain
+            every answer, so concepts finally make sense.
+          </p>
+          <div class="hero-actions">
+            <a href="courses.html" class="btn btn-primary btn-lg">
+              Explore Courses <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="practice.html" class="btn btn-outline-light btn-lg">
+              <i data-lucide="pencil-line"></i> Try the Practice Quiz
+            </a>
+          </div>
+          <ul class="hero-points">
+            <li><i data-lucide="circle-check"></i> No sign-up</li>
+            <li><i data-lucide="circle-check"></i> Works on any phone</li>
+            <li><i data-lucide="circle-check"></i> Progress saved automatically</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="solution-card graph-paper" aria-label="Worked example: solving 2x + 3 = 11 gives x = 4">
+            <div class="solution-head">
+              <strong>Worked example</strong>
+              <span>From Lesson 2</span>
+            </div>
+            <ol class="solution-steps" aria-hidden="true">
+              <li style="--i:0"><span class="eq">2<var>x</var> + 3 = 11</span><span class="why">The equation</span></li>
+              <li style="--i:1"><span class="eq">2<var>x</var> + 3 <span class="op">− 3</span> = 11 <span class="op">− 3</span></span><span class="why">Subtract 3 from both sides</span></li>
+              <li style="--i:2"><span class="eq">2<var>x</var> = 8</span><span class="why">Simplify</span></li>
+              <li style="--i:3"><span class="eq">2<var>x</var> <span class="op">÷ 2</span> = 8 <span class="op">÷ 2</span></span><span class="why">Divide both sides by 2</span></li>
+              <li style="--i:4" class="is-answer"><span class="eq"><var>x</var> = 4</span><span class="why">Answer</span></li>
+            </ol>
+            <p class="solution-check"><i data-lucide="circle-check"></i> Check: 2(4) + 3 = 11. Correct.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. What's inside: counted from the real lesson and quiz data by js/home.js -->
+    <section class="stats-strip" aria-label="What Study Corner includes">
+      <div class="container">
+        <ul class="stats-list">
+          <li><span class="stat-value" id="stat-lessons">3</span><span class="stat-label">Step-by-step lessons</span></li>
+          <li><span class="stat-value" id="stat-examples">15</span><span class="stat-label">Fully worked examples</span></li>
+          <li><span class="stat-value" id="stat-questions">8</span><span class="stat-label">Practice questions with explanations</span></li>
+          <li><span class="stat-value">₹0</span><span class="stat-label">Free, with no account needed</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- C. Learning categories (cards built by js/home.js) -->
+    <section class="section section--white" aria-labelledby="subjects-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Subjects</span>
+          <h2 class="section-title" id="subjects-title">Choose what you want to learn</h2>
+          <p class="section-subtitle">Start with Mathematics today. Science and English are on the way.</p>
+        </div>
+        <div class="grid grid-3" id="subject-grid"></div>
+      </div>
+    </section>
+
+    <!-- D. Featured lesson (card built by js/home.js) -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Featured lesson</span>
+          <h2 class="section-title" id="featured-title">Start with the basics of algebra</h2>
+          <p class="section-subtitle">A beginner-friendly course that builds your confidence one step at a time.</p>
+        </div>
+        <div id="featured-course"></div>
+      </div>
+    </section>
+
+    <!-- E. How it works -->
+    <section class="section section--white" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">How it works</span>
+          <h2 class="section-title" id="how-title">Three steps from confused to confident</h2>
+        </div>
+        <ol class="steps-track">
+          <li>
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3 class="card-title">Choose a topic</h3>
+            <p class="card-text">Pick a chapter that matches your class and what you want to improve.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3 class="card-title">Learn it step by step</h3>
+            <p class="card-text">Read short lessons with clear definitions, worked examples and common mistakes to avoid.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3 class="card-title">Test yourself</h3>
+            <p class="card-text">Answer quiz questions, get instant feedback and see exactly what to revise.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- F. Why Study Corner? -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container why-grid">
+        <div>
+          <div class="section-header">
+            <span class="section-eyebrow">Why Study Corner</span>
+            <h2 class="section-title" id="why-title">Built around how students actually learn</h2>
+          </div>
+          <ul class="why-list">
+            <li>
+              <div class="icon-box icon-box--blue"><i data-lucide="lightbulb"></i></div>
+              <div><h3>Plain-language explanations</h3><p>Short sentences and no unexplained jargon.</p></div>
+            </li>
+            <li>
+              <div class="icon-box icon-box--blue"><i data-lucide="list-ordered"></i></div>
+              <div><h3>Every step shown</h3><p>Each solution shows what to do next and why it works.</p></div>
+            </li>
+            <li>
+              <div class="icon-box icon-box--green"><i data-lucide="zap"></i></div>
+              <div><h3>Instant, useful feedback</h3><p>Every quiz answer comes with an explanation, right or wrong.</p></div>
+            </li>
+            <li>
+              <div class="icon-box icon-box--navy"><i data-lucide="chart-no-axes-column"></i></div>
+              <div><h3>See your progress</h3><p>Track finished lessons and quiz scores, and pick up where you left off.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="feedback-demo graph-paper" aria-label="Example of quiz feedback: solving 4x + 9 = 1 gives x = −2, with an explanation">
+          <div class="feedback-demo-head" aria-hidden="true">
+            <span>Practice question</span><span>Instant feedback</span>
+          </div>
+          <p class="feedback-demo-q" aria-hidden="true">Solve: 4x + 9 = 1</p>
+          <ul class="demo-options" aria-hidden="true">
+            <li>x = 2</li>
+            <li class="is-correct">x = −2 <i data-lucide="circle-check"></i></li>
+            <li>x = −8</li>
+            <li>x = 2.5</li>
+          </ul>
+          <p class="feedback-demo-note" aria-hidden="true">
+            <strong>Correct.</strong> Subtract 9 from both sides to get 4x = −8, then divide both sides by 4: x = −2.
+          </p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- G. Questions -->
+    <section class="section section--white" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <div class="section-header">
+          <span class="section-eyebrow">Questions</span>
+          <h2 class="section-title" id="faq-title">Good to know before you start</h2>
+          <p class="section-subtitle">Can't find your answer? <a href="contact.html">Send us a message</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is Study Corner really free?</summary>
+            <p>Yes. Every lesson and quiz is free to use, with no hidden payments.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to create an account?</summary>
+            <p>No. Open any lesson and start learning straight away. There is no sign-up or password.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where is my progress saved?</summary>
+            <p>In your own browser on this device. It isn't sent anywhere, so it won't appear on another phone or laptop. You can reset it any time from the Progress page.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which classes and subjects are covered?</summary>
+            <p>Lessons are written for Classes 8–10. Mathematics is available now, starting with Linear Equations in One Variable. More maths chapters, Science and English are coming soon.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use it on my phone?</summary>
+            <p>Yes. Every page is designed to work on phones, tablets and laptops.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band ink-surface">
+          <div>
+            <h2>Start with Linear Equations today</h2>
+            <p>Lesson 1 takes about 15 minutes. No sign-up needed.</p>
+          </div>
+          <a href="lesson.html?course=linear-equations&amp;lesson=1" class="btn btn-light btn-lg">
+            Start Lesson 1 <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer, filled in by js/navigation.js -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Scripts: icon library → data → shared helpers → header/footer → this page -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="course-data.js"></script>
+  <script src="lessons.js"></script>
+  <script src="questions.js"></script>
+  <script src="main.js"></script>
+  <script src="navigation.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

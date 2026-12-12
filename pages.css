@@ -1,0 +1,428 @@
+/* ==========================================================
+   Study Corner — css/pages.css
+   Styles for the About and Contact pages.
+   ========================================================== */
+
+/* ---------- About: mission ---------- */
+.mission-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.mission-quote {
+  margin: var(--space-5) 0;
+  padding: var(--space-5) var(--space-6);
+  border-left: 4px solid var(--color-primary);
+  background: var(--color-primary-soft);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.mission-quote p {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--color-navy);
+}
+
+.about-text {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin: 0 0 var(--space-4);
+}
+
+.about-text strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.mission-points {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-6);
+}
+
+.mission-points li {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.mission-points .icon-box {
+  flex-shrink: 0;
+}
+
+.mission-point-title {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 var(--space-1);
+}
+
+.mission-points .card-text {
+  margin: 0;
+}
+
+/* ---------- About: creator ---------- */
+.creator-card {
+  display: flex;
+  gap: var(--space-7);
+  align-items: flex-start;
+  padding: var(--space-7);
+}
+
+.creator-avatar {
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-full);
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-navy));
+  color: var(--color-white);
+}
+
+.creator-avatar svg {
+  width: 44px;
+  height: 44px;
+}
+
+.creator-body {
+  min-width: 0;
+}
+
+.creator-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.tech-list li {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+/* ---------- About: privacy ---------- */
+#privacy {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4));
+}
+
+.privacy-card {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: var(--space-7);
+  background: var(--color-success-soft);
+  border: 1px solid #BBF7D0;
+  border-radius: var(--radius-lg);
+}
+
+.privacy-card .icon-box {
+  flex-shrink: 0;
+}
+
+.privacy-card > div:last-child {
+  min-width: 0;
+}
+
+/* ---------- Contact: layout ---------- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.contact-card {
+  padding: var(--space-7);
+}
+
+.contact-side {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.contact-side .block-title {
+  margin-bottom: var(--space-4);
+}
+
+.contact-side .card-text {
+  margin: 0;
+}
+
+.contact-side a,
+.privacy-card a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Honest "this is a demo" notice */
+.demo-notice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  margin: 0 0 var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-border);
+  color: var(--color-navy);
+  font-size: 0.925rem;
+  line-height: 1.5;
+}
+
+.demo-notice svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  color: var(--color-primary);
+}
+
+/* ---------- Contact: error summary ---------- */
+.error-summary {
+  margin: 0 0 var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid #FECACA;
+  border-left: 4px solid #DC2626;
+  background: #FEF2F2;
+}
+
+.error-summary:focus {
+  outline: 3px solid rgba(220, 38, 38, 0.3);
+  outline-offset: 2px;
+}
+
+.error-summary-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-2);
+  font-weight: 600;
+  color: #991B1B;
+}
+
+.error-summary-title svg {
+  width: 20px;
+  height: 20px;
+}
+
+.error-summary ul {
+  margin: 0;
+  padding-left: var(--space-6);
+}
+
+.error-summary li + li {
+  margin-top: var(--space-1);
+}
+
+.error-summary a {
+  color: #B91C1C;
+  text-decoration: underline;
+  font-size: 0.925rem;
+}
+
+/* ---------- Contact: form fields ---------- */
+.form-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.form-field {
+  margin-bottom: var(--space-5);
+  min-width: 0;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-navy);
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.label-row .form-label {
+  margin-bottom: var(--space-2);
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.required {
+  color: #DC2626;
+}
+
+.field-hint {
+  margin: var(--space-2) 0 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.field-error {
+  margin: var(--space-2) 0 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #B91C1C;
+}
+
+.form-field.has-error .form-control {
+  border-color: #DC2626;
+  background: #FFFBFB;
+}
+
+.form-field.has-error .form-control:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+textarea.form-control {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.6;
+  font-family: inherit;
+}
+
+.char-counter {
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.char-counter.is-near-limit {
+  color: #B45309;
+  font-weight: 600;
+}
+
+.form-footnote {
+  margin: 0 0 var(--space-5);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* ---------- Contact: result panel ---------- */
+.form-result {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+}
+
+.form-result:focus {
+  outline: none;
+}
+
+.form-result .icon-box {
+  margin: 0 auto var(--space-4);
+}
+
+.form-result .card-text {
+  max-width: 480px;
+  margin: var(--space-3) auto var(--space-6);
+  line-height: 1.65;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .mission-grid {
+    gap: var(--space-7);
+  }
+}
+
+@media (max-width: 900px) {
+  .mission-grid,
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .creator-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-6);
+    gap: var(--space-5);
+  }
+
+  .tech-list {
+    justify-content: center;
+  }
+
+  .creator-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .privacy-card {
+    flex-direction: column;
+    padding: var(--space-6);
+  }
+
+  .contact-card {
+    padding: var(--space-5);
+  }
+
+  .form-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .mission-quote {
+    padding: var(--space-4);
+  }
+
+  .mission-quote p {
+    font-size: 1.05rem;
+  }
+
+  .mission-points,
+  .privacy-card,
+  .creator-card {
+    padding: var(--space-5);
+  }
+}
+
+/* Keep focused fields / error summary clear of the sticky header */
+.contact-card .form-control,
+.error-summary,
+.form-result {
+  scroll-margin-top: calc(var(--header-height) + var(--space-5));
+}

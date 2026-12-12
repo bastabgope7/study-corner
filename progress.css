@@ -1,0 +1,473 @@
+/* ==========================================================
+   Study Corner — progress.css
+   Styles used only on the Progress dashboard (progress.html).
+   ========================================================== */
+
+.status-message {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid #BBF7D0;
+  border-radius: var(--radius-md);
+  background-color: var(--color-success-soft);
+  font-weight: 500;
+  color: var(--color-success-dark);
+}
+
+/* ---------- Overview ---------- */
+.overview-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-7);
+  margin-bottom: var(--space-6);
+  padding: var(--space-7);
+}
+
+.overview-ring {
+  width: 128px;
+  height: 128px;
+  margin: 0;
+}
+
+.overview-ring .score-ring-value {
+  width: 100px;
+  height: 100px;
+  font-size: 1.35rem;
+}
+
+.overview-label {
+  margin-bottom: var(--space-1);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.overview-heading {
+  margin-bottom: var(--space-2);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem);
+}
+
+.overview-text strong {
+  color: var(--color-navy);
+}
+
+/* ---------- Statistics ---------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.stat-card {
+  padding: var(--space-5);
+}
+
+.stat-card .icon-box {
+  width: 40px;
+  height: 40px;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-md);
+}
+
+.stat-card .icon-box svg {
+  width: 20px;
+  height: 20px;
+}
+
+.stat-card-value {
+  margin-bottom: 2px;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-navy);
+}
+
+.stat-card-label {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Two columns ---------- */
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-7);
+  margin-bottom: var(--space-8);
+}
+
+.dashboard-columns .block-title {
+  font-size: 1.25rem;
+}
+
+/* Course progress */
+.course-progress-card {
+  padding: var(--space-6);
+}
+
+.course-progress-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.course-progress-title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.course-progress-title a {
+  color: var(--color-navy);
+}
+
+.course-progress-title a:hover {
+  color: var(--color-primary);
+}
+
+.course-progress-percent {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.course-progress-card .progress-bar {
+  margin-bottom: var(--space-2);
+}
+
+.course-progress-summary {
+  margin-bottom: var(--space-4);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.progress-lesson-list {
+  display: grid;
+  border-top: 1px solid var(--color-border);
+}
+
+.progress-lesson {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.progress-lesson:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.progress-lesson-index {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.progress-lesson-index svg {
+  width: 16px;
+  height: 16px;
+}
+
+.progress-lesson-index.is-completed {
+  border-color: var(--color-success);
+  background-color: var(--color-success);
+  color: var(--color-white);
+}
+
+.progress-lesson-index.is-in-progress {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.progress-lesson-title {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+.progress-lesson-title:hover {
+  color: var(--color-primary);
+}
+
+/* Quiz history */
+.best-score {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid #BBF7D0;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-success-soft);
+}
+
+.best-score > svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--color-success);
+}
+
+.best-score > span {
+  display: grid;
+}
+
+.best-score-label {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.best-score strong {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  line-height: 1.3;
+  color: var(--color-navy);
+}
+
+.best-score-count {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.history-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.history-table th,
+.history-table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.history-table th {
+  background-color: var(--color-bg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.history-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.history-table .badge {
+  margin-left: var(--space-1);
+}
+
+.history-empty {
+  padding: var(--space-7) var(--space-5);
+}
+
+/* ---------- Data and reset ---------- */
+.data-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+.data-card .block-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: 1.1rem;
+}
+
+.data-card .block-title svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-primary);
+}
+
+.btn-danger-outline {
+  border-color: #FECACA;
+  background-color: var(--color-white);
+  color: #B91C1C;
+}
+
+.btn-danger-outline:hover {
+  background-color: #FEF2F2;
+}
+
+.btn-danger {
+  background-color: #DC2626;
+  color: var(--color-white);
+}
+
+.btn-danger:hover {
+  background-color: #B91C1C;
+}
+
+.reset-confirm {
+  max-width: 340px;
+  padding: var(--space-4);
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-md);
+  background-color: #FEF2F2;
+}
+
+.reset-question {
+  margin-bottom: var(--space-1);
+  color: #7F1D1D;
+}
+
+.reset-warning {
+  margin-bottom: var(--space-3);
+  font-size: 0.875rem;
+  color: #991B1B;
+}
+
+.reset-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .dashboard-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .overview-card {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--space-5);
+    padding: var(--space-5);
+  }
+
+  .overview-action {
+    grid-column: 1 / -1;
+  }
+
+  .overview-action .btn {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-grid .stat-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .data-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reset-confirm {
+    max-width: none;
+  }
+
+  /* Table becomes stacked cards on small screens */
+  .history-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .history-table,
+  .history-table tbody,
+  .history-table tr,
+  .history-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .history-table tr {
+    padding: var(--space-3) var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .history-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .history-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-1) 0;
+    border-bottom: 0;
+    text-align: right;
+  }
+
+  .history-table td::before {
+    content: attr(data-label);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-align: left;
+    color: var(--color-text-muted);
+  }
+}
+
+@media (max-width: 480px) {
+  .overview-card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
+
+  .stat-card {
+    padding: var(--space-4);
+  }
+
+  .stat-card-value {
+    font-size: 1.5rem;
+  }
+
+  .course-progress-card {
+    padding: var(--space-4);
+  }
+
+  .progress-lesson {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .progress-lesson .badge {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .reset-actions .btn {
+    flex: 1;
+  }
+
+  .data-card .btn {
+    width: 100%;
+  }
+}
